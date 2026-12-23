@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Year Review"
+  short_description: "Generate a personalized annual AI-agent Wrapped report: 12-page offline swipeable HTML cards and a 1080x1920 shareable receipt poster."
+  default_prompt: "Use $agent-year-review to turn my conversations with AI this year into an interactive 12-page Year in Review HTML report and a 9:16 receipt poster."

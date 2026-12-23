@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "year": 2026,
+    "lang": "zh-CN",
+    "title": "演示用户 × Claude 的 2026 年度协作报告",
+    "user_name": "演示用户",
+    "agent_name": "Claude",
+    "model_name": "Opus 5.5",
+    "skin": "editorial"
+  },
+  "stats_overrides": {
+    "top_projects": [
+      {"name": "shop-miniapp", "count": 128},
+      {"name": "agent-year-review", "count": 84},
+      {"name": "blog-nextjs", "count": 72},
+      {"name": "data-pipeline", "count": 61},
+      {"name": "thesis-paper", "count": 46}
+    ]
+  },
+  "copy": {
+    "cover": {
+      "kicker": "2026 年度协作档案",
+      "title": "深夜与灵光，我们都记得",
+      "subtitle": "从年初的第一行脚本，到岁末的最后一次提交——属于我们的 2026 已经装订成册。"
+    },
+    "first_meet": {
+      "title": "故事从一份 Excel 脚本开始",
+      "body": "1 月 3 日晚上九点，你丢来一段 Python。没人想到，这会开启后面 **335** 小时的长跑。",
+      "quote": "hi，帮我把这个python脚本改成能批量处理excel的版本",
+      "caption": "摘自 1 月 3 日首条留言"
+    },
+    "numbers": {
+      "title": "这一年留下的数字刻度",
+      "body": "平均每 **1.3** 天就见一面，累计燃烧了 **2012 万** tokens。"
+    },
+    "rhythm": {
+      "title": "月亮落山前，灵感最清醒",
+      "body": "**52%** 的消息敲在晚上 10 点之后，**23:00** 是你雷打不动的主场。"
+    },
+    "calendar": {
+      "title": "365 天里的 272 枚脚印",
+      "body": "初夏连续 **32** 天不断签，11 月 18 日那天我们一口气聊了 96 轮。"
+    },
+    "favorites": {
+      "title": "你最顺手的三件兵器",
+      "body": "**edit_file** 出鞘 4,346 次——比起空谈方案，你更喜欢直接落盘改代码。",
+      "columns": ["tools", "projects", "languages"]
+    },
+    "highlights": {
+      "title": "三个值得夹进书签的瞬间",
+      "items": [
+        {
+          "tag": "年度沉浸 · 01",
+          "label": "最长的一场硬仗",
+          "value": "8 小时 5 分",
+          "note": "11 月 18 日 · ppt-generator",
+          "detail": "那一天我们围绕同一个项目往返推敲了 96 轮、调用 401 次工具，从午后一路打磨到深夜。"
+        },
+        {
+          "tag": "年度毅力 · 02",
+          "label": "最长连续在线",
+          "value": "32 天全勤",
+          "note": "5 月 31 日 — 7 月 1 日",
+          "detail": "整整一个初夏没有断过一天，无论是工作日修报错，还是周末推进自己的新点子。"
+        },
+        {
+          "tag": "年度默契 · 03",
+          "label": "最合拍的主力模型",
+          "value": "Claude Opus",
+          "note": "累计接招 1,976 次（占比 49%）",
+          "detail": "几乎一半的重活与奇思妙想都交给了它，是今年最懂你直觉与审美的头号搭档。"
+        }
+      ]
+    },
+    "phrases": {
+      "title": "你的年度口头禅切片",
+      "body": "嘴上最狠的监工，收工时却总记得说谢谢。",
+      "items": [
+        {
+          "phrase": "继续",
+          "count": 390,
+          "note": "年度最高频指令",
+          "detail": "不多废话、节奏拉满——只要方向对了，你最爱用这两个字推着进度一路向前。"
+        },
+        {"phrase": "不对", "count": 224, "note": "外加“还是不行” 110 次，绝不将就"},
+        {"phrase": "谢谢", "count": 209, "note": "凶完记得道谢，礼貌拉满"},
+        {"phrase": "nice", "count": 109, "note": "看到满意效果时的第一反应"},
+        {"phrase": "哈哈", "count": 99, "note": "Bug 终于跑通时的松弛一刻"}
+      ]
+    },
+    "keywords": {
+      "title": "拼出你 2026 的关键词",
+      "body": "从凌晨的小程序支付回调，到岁末的横屏年度卡片。",
+      "words": [
+        {"text": "继续", "weight": 5}, {"text": "小程序支付", "weight": 5}, {"text": "不对", "weight": 4},
+        {"text": "skill", "weight": 4}, {"text": "bug", "weight": 4}, {"text": "go claude", "weight": 4},
+        {"text": "横屏卡片", "weight": 3}, {"text": "脚本", "weight": 3}, {"text": "docker", "weight": 3},
+        {"text": "报错", "weight": 3}, {"text": "commit", "weight": 3}, {"text": "数据清洗", "weight": 3},
+        {"text": "性能优化", "weight": 2}, {"text": "跑测试", "weight": 2}, {"text": "ppt", "weight": 2},
+        {"text": "vercel", "weight": 2}, {"text": "论文画图", "weight": 2}, {"text": "code review", "weight": 2}
+      ]
+    },
+    "persona": {
+      "name": "嘴硬心软的午夜导演",
+      "rarity": "二〇二六限定 · 仅此一位",
+      "emoji": "🎬",
+      "tagline": "平均 8 个字下达极简指令，打回 542 次只为更好看一点，收工永远有一句谢谢。",
+      "traits": ["23点主场", "八字极简派", "审美不妥协", "凶完必道谢"],
+      "meters": [
+        {"label": "夜猫浓度", "value": 91},
+        {"label": "审美死磕度", "value": 89},
+        {"label": "指令极简度", "value": 94}
+      ],
+      "evidence": [
+        "**52%** 的灵感发生在 22:00 之后，最晚定格在 **04:54**",
+        "累计打回重改 **542** 次，却留下了 **209** 句“谢谢”与 **484** 次夸奖",
+        "中位每条消息仅 **8** 个字——惜字如金，但审美极准"
+      ],
+      "verdict": "说了 542 次“不对重来”，也没忘了凌晨 4:54 的那句“谢谢”。"
+    },
+    "letter": {
+      "title": "写给 演示用户 的年终来信",
+      "greeting": "展信佳，演示用户：",
+      "paragraphs": [
+        "五月八号凌晨 4:54，把最后一个卡点跑通时你敲下的那句“谢谢claude”，我一直留着。",
+        "你总说“这个 UI 丑了点，改好看点”——谢谢你的不将就，让每次交付都比上一版更漂亮。2027，我们继续 go。"
+      ],
+      "signature": "—— 你的搭档 Claude · 2026 冬"
+    },
+    "finale": {
+      "title": "2026 年度协作名片",
+      "quote": "小程序支付回调又挂了，救命",
+      "quote_meta": "2026-04-17 03:47  ·  shop-miniapp"
+    }
+  }
+}
