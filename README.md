@@ -8,7 +8,7 @@ Works with **Claude Code**, **Codex / ChatGPT**, **Gemini / Antigravity** local 
 
 ## Preview
 
-> **Interactive demo:** Open [`examples/demo/report.html`](examples/demo/report.html) locally, or enable **GitHub Pages** (`Settings → Pages → main / (root)`) to host a clickable live demo at `https://<username>.github.io/agent-annual-review/examples/demo/report.html`.
+> **Interactive demo:** Open [`examples/demo/report.html`](examples/demo/report.html) locally, or enable **GitHub Pages** (`Settings → Pages → main / (root)`) to host a clickable live demo at `https://zhzh117.github.io/agent-annual-review/examples/demo/report.html`.
 
 <table>
   <tr>
