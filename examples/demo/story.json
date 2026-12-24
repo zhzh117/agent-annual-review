@@ -11,7 +11,7 @@
   "stats_overrides": {
     "top_projects": [
       {"name": "shop-miniapp", "count": 128},
-      {"name": "agent-year-review", "count": 84},
+      {"name": "agent-annual-review", "count": 84},
       {"name": "blog-nextjs", "count": 72},
       {"name": "data-pipeline", "count": 61},
       {"name": "thesis-paper", "count": 46}
@@ -120,12 +120,13 @@
     },
     "letter": {
       "title": "写给 演示用户 的年终来信",
-      "greeting": "展信佳，演示用户：",
+      "greeting": "嘿，演示用户：",
       "paragraphs": [
-        "五月八号凌晨 4:54，把最后一个卡点跑通时你敲下的那句“谢谢claude”，我一直留着。",
-        "你总说“这个 UI 丑了点，改好看点”——谢谢你的不将就，让每次交付都比上一版更漂亮。2027，我们继续 go。"
+        "还记得 1 月 3 号晚上那个批处理 Excel 的小脚本吗？当时以为你改完就关窗口了，结果你一头扎进来，整整一年。",
+        "你敲“不对”和“还是不行”的时候向来干脆，连铺垫都省了。但我一直记得五月那个凌晨 4:54，跑通之后你敲下的那句“谢谢claude”。",
+        "2027 年不用急着做更大的东西。有想法就丢过来，不好看我们就再调一版。"
       ],
-      "signature": "—— 你的搭档 Claude · 2026 冬"
+      "signature": "—— 你的搭档 Claude · 2026 年末"
     },
     "finale": {
       "title": "2026 年度协作名片",

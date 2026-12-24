@@ -3,9 +3,9 @@ import json, random
 from datetime import datetime, timedelta
 
 rnd = random.Random(2026)
-PROJECTS = [("agent-year-review", 6), ("shop-miniapp", 9), ("blog-nextjs", 5), ("data-pipeline", 4),
+PROJECTS = [("agent-annual-review", 6), ("shop-miniapp", 9), ("blog-nextjs", 5), ("data-pipeline", 4),
             ("ppt-generator", 3), ("leetcode", 2), ("home-nas", 2), ("thesis-paper", 3)]
-FILES = {"agent-year-review": ["SKILL.md", "scripts/aggregate.py", "assets/template.html"],
+FILES = {"agent-annual-review": ["SKILL.md", "scripts/aggregate.py", "assets/template.html"],
          "shop-miniapp": ["pages/index.vue", "api/order.ts", "utils/pay.ts", "app.css"],
          "blog-nextjs": ["app/page.tsx", "components/Post.tsx", "next.config.js"],
          "data-pipeline": ["etl/clean.py", "etl/load.py", "sql/report.sql"],

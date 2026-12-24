@@ -1,5 +1,5 @@
 ---
-name: agent-year-review
+name: agent-annual-review
 description: >-
   Generate or refine a personal "Year in Review / Wrapped" report of a user's year with an AI agent
   (Claude, Codex/GPT, Gemini, Antigravity, etc.). Reads local chat logs, exports, or memory archives,
@@ -55,10 +55,12 @@ Inspect `coverage` before writing: verify that `daily` and `hourly` sums match `
 
 ### 3. Author `story.json`
 
+**Before drafting, study the reference demo**: read [examples/demo/story.json](examples/demo/story.json) (and inspect [examples/demo/receipt.png](examples/demo/receipt.png) if your host supports image viewing) to calibrate pacing, title rhythm, bookmark card length balance, letter warmth, and receipt quote selection. Use it strictly as a **craft & structure reference** — never copy demo numbers, quotes, project names, or persona titles into a real user's report.
+
 Follow [references/writing.md](references/writing.md) and [references/data-schema.md](references/data-schema.md) §3:
 
 - **Find a bookend arc first**: Compare the earliest recorded prompt with the final milestone of the year so the cover, first-meet card, bookmarks, and closing letter share one coherent through-line rather than reading like 12 disconnected charts.
-- **Write people and states, not static objects**: Favor active, human chapter titles (e.g., *"Sharpest right before sunset"* / *"太阳落山前，头脑最清醒"* instead of *"Desk lamp at 5 PM"*).
+- **Write people and states, not static objects**: Favor active, human chapter titles (e.g., *"Still wide awake at 11 p.m."* / *"月亮落山前，灵感最清醒"* instead of *"Nighttime usage chart"*).
 - **Build suspense & synthesize a 1-of-1 persona**: Keep Page 1 as an atmospheric opening — never spoil the persona on the cover. Reveal the persona on Page 10 using the contrast formula `[Attitude/Contrast] + [Time/Scene] + [Modern Role]` (8–9 Chinese chars or 2–4 punchy English words). Never pick from a canned 16-type list.
 - **Strict truthfulness & clean prose**: Every quoted string (`quote`, `night_quote`, `finale.quote`, or quoted bookmark text) must appear **verbatim** in the user's records (use `……` / `...` for omissions; never put quotation marks around paraphrases). Move methodology and provenance notes into `meta.note` (`ⓘ` modal) so card bodies stay literary.
 - **Curate the receipt highlight quote**: Set `finale.quote` (plus `finale.quote_meta`) to the single **most meaningful or characteristic verbatim quote** of the year for the slot above the receipt barcode — do not blindly reuse `latest_night` if that message isn't representative.
@@ -85,9 +87,19 @@ node scripts/export-receipt.cjs report.html receipt.png editorial
 
 Confirm `receipt.png` is `1080×1920`, the seal stamp splits cleanly, and the highlight quote renders crisply above the barcode.
 
-### 6. Deliver
+### 6. Deliver (Embed Inline by Default)
 
-- Embed `report.html` if the host supports interactive HTML embeds; otherwise provide clickable file links to `report.html` and `receipt.png`, noting the actual date coverage.
+**Always display the generated report inline in the conversation by default** whenever the host supports it — do not wait for the user to ask:
+
+| Host | Default Delivery |
+|---|---|
+| **Antigravity** | First create `<artifact_dir>/year-review-<year>.html` via the native file-creation tool (`UserFacing: true`, `RequestFeedback: false` in `ArtifactMetadata`), run `render.py --out` onto that exact path, and **embed it inline in your reply**: `<agent-embed src="file:///<artifact_dir>/year-review-<year>.html"></agent-embed>` (omit any `height` attribute). |
+| **ChatGPT Desktop / Web** | **Embed inline by default** by outputting the rendered HTML directly inside an interactive **Canvas / HTML preview** right in the conversation. |
+| **Claude Desktop / Web** | **Embed inline by default** by outputting the rendered HTML directly as an interactive **HTML Artifact** right in the conversation. |
+| **Gemini Web** | **Embed inline by default** by outputting the rendered HTML directly as an interactive **Canvas / HTML preview** right in the conversation. |
+| **Pure CLI Hosts (Claude Code / Codex / Gemini CLI)** | Inline embeds are unavailable — provide clickable links to `report.html` and `receipt.png` and open `report.html` in the default browser (`start` / `open` / `xdg-open`). |
+
+- Also mention the actual date coverage and remind the user they can switch themes in the bottom bar and export either the **3:4 Bento card** or **9:16 Receipt PNG** via **Export poster**.
 - Reuse the verified `stats.json` snapshot for subsequent copy/style revisions unless the user asks to refresh the underlying logs.
 
 ---

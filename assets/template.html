@@ -17,7 +17,7 @@ body{
 /* ==================== 4 DISTINCT VISUAL SKINS ==================== */
 .stage{
   --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Source Han Sans SC","Noto Sans CJK SC","Segoe UI",system-ui,-apple-system,sans-serif;
-  --editorial:"Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong","SimSun","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
+  --editorial:"Source Han Serif SC","Noto Serif CJK SC","Songti SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei",sans-serif;
   --mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,"Liberation Mono","Microsoft YaHei UI",monospace;
   --bg:#F5EFE4;--bg2:#EAE1D0;--card:#FCF9F3;--card2:#EFE6D5;
   --ink:#181614;--muted:#574F45;--faint:rgba(24,22,20,.08);
@@ -586,6 +586,43 @@ body:has([data-skin="pop"]){background:#f4e9c7}
  .ov .seg button,.ov-btn{font-size:13px;padding:8px 2px;white-space:normal}
 }
 @media(max-height:500px) and (min-width:651px){
+ .stage{width:min(680px,96vw);padding:2px 0}
+ .vp{min-height:382px;aspect-ratio:16/9}
+ .content{min-height:382px;padding:22px 24px 15px}
+ .card{--fs-k:12px;--fs-h:clamp(19px,3.4cqw,25px);--fs-p:clamp(12.5px,1.9cqw,14px);--fs-s:clamp(12px,1.7cqw,13px)}
+ .year{font-size:clamp(60px,13cqw,86px)!important}
+ .cover-grid .h{font-size:clamp(18px,3.2cqw,24px)!important;margin-bottom:6px}
+ .cover-capsule{padding:12px 14px;gap:8px}
+ .capsule-head{font-size:15px;padding-bottom:5px}
+ .capsule-list{gap:4px}
+ .open-btn{padding:6px 12px;font-size:13px}
+ /* keep Finale Bento compact & 4-column inside inline chat embeds */
+ .bento-head{margin-bottom:6px}
+ .bento-grid{grid-template-columns:.95fr 1.65fr;gap:8px}
+ .bento-hero{padding:9px 11px;gap:4px}
+ .bento-emblem{width:38px;height:38px;font-size:19px}
+ .bento-pname{font-size:17px!important}
+ .bento-hero .s{font-size:12px;line-height:1.35}
+ .bento-meters{gap:3px;margin:1px 0}
+ .bm-row{grid-template-columns:58px 1fr 30px;gap:4px;font-size:11.5px}
+ .bento-traits{gap:3px}
+ .bento-traits .chip{font-size:11px;padding:2px 6px}
+ .bento-right{gap:6px}
+ .bento-stats{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px}
+ .bs-tile{padding:6px 4px}
+ .bs-num{font-size:15px!important}
+ .bs-lbl{font-size:11px!important}
+ .bento-mid{gap:6px}
+ .bm-card{padding:7px 9px;gap:2px}
+ .bm-k{font-size:11.5px;padding-bottom:2px}
+ .bm-kv{font-size:11.5px;gap:4px}
+ .bento-foot{padding:6px 10px;gap:4px}
+ .mini-heat{height:14px}
+ .verdict{font-size:11.5px!important;line-height:1.3}
+ .dock{margin-top:6px;min-height:30px}
+ .d-btn{height:28px;font-size:12px;padding:0 10px}
+ .d-btn.icon{width:28px}
+ .sk-pill{height:22px;font-size:12px;padding:0 8px}
  .ov .side{gap:7px}
  .ov-hint,.ov-lbl{display:none}
  .ov-btn,.ov .seg button{padding:5px}
@@ -624,7 +661,7 @@ const L10N={
   vol_meta:'共 {n} 场对话',poster_badge:'{y} 年度报告',footprint:'{y} 年 · 有记录的日子共 {a} 天',
   rc_host:'协作搭档：',rc_client:'创作者：',rc_year:'年度：',rc_col_l:'年度协作明细',rc_col_r:'记录数值',
   rc_tool1:'最常用的工具',rc_ph_n:'高频口头禅',rc_total_tok:'Token 消耗',rc_total_chr:'消息总字数（字符）',rc_verified:'{y} 年度印证',
-  labels:{sessions:'对话场数',user_messages:'消息条数',agent_messages:'条回复',tool_calls:'工具调用',active_days:'活跃天数',active_days_title:'活跃天数',active_hours:'活跃小时',tokens:'Token 消耗',chars_typed:'消息字符',streak:'连续天数',days:'天',busiest_day:'最忙一天',peak_hour:'黄金时段',latest_night:'最晚留言',tools:'常用工具',models:'常用模型',projects:'常驻项目',languages:'主力语言',times:'次',msgs:'条消息',first_meet:'初次相遇',persona_kicker:'你的年度定制人设',poster_kicker:'年度协作报告',made_with:'由 agent-year-review 本地离线生成',longest_session:'最长对话',minutes:'分钟',hours:'小时',top_phrase:'年度口头禅',rhythm_box:'作息坐标',stack_box:'主力印记',edition:'年度限定',receipt_title:'{y} 年度协作小票',receipt_thanks:'感谢这一年的每一次并肩创造'}},
+  labels:{sessions:'对话场数',user_messages:'消息条数',agent_messages:'条回复',tool_calls:'工具调用',active_days:'活跃天数',active_days_title:'活跃天数',active_hours:'活跃小时',tokens:'Token 消耗',chars_typed:'消息字符',streak:'连续天数',days:'天',busiest_day:'最忙一天',peak_hour:'黄金时段',latest_night:'最晚留言',tools:'常用工具',models:'常用模型',projects:'常驻项目',languages:'主力语言',times:'次',msgs:'条消息',first_meet:'初次相遇',persona_kicker:'你的年度定制人设',poster_kicker:'年度协作报告',made_with:'由 agent-annual-review 本地离线生成',longest_session:'最长对话',minutes:'分钟',hours:'小时',top_phrase:'年度口头禅',rhythm_box:'作息坐标',stack_box:'主力印记',edition:'年度限定',receipt_title:'{y} 年度协作小票',receipt_thanks:'感谢这一年的每一次并肩创造'}},
  en:{prev:'Previous',next:'Next',export:'Export poster',save:'Download PNG',copy:'Copy image',copied:'Copied ✓',close:'Back to cards',replay:'Replay',
   fmt_lbl:'Poster layout',skin_lbl:'Visual style',fmt_bento:'🍱 3:4 Bento',fmt_receipt:'🧾 9:16 Receipt',
   skins:{editorial:'Editorial',pop:'Pop Zine',bento:'Clean Bento',noir:'Darkroom'},
@@ -638,7 +675,7 @@ const L10N={
   vol_meta:'VOL.{y} · {n} SESSIONS',poster_badge:'{y} ANNUAL',footprint:'{y} FOOTPRINT · {a}/{d} DAYS ({p}%)',
   rc_host:'AGENT: ',rc_client:'CREATOR: ',rc_year:'YEAR: ',rc_col_l:'ITEM / COLLABORATION METRIC',rc_col_r:'VALUE',
   rc_tool1:'Top Tool',rc_ph_n:'Phrase',rc_total_tok:'TOTAL TOKENS',rc_total_chr:'TOTAL CHARS',rc_verified:'{y} VERIFIED',
-  labels:{sessions:'sessions',user_messages:'messages',agent_messages:'replies',tool_calls:'tool calls',active_days:'active days',active_days_title:'Active days',active_hours:'active hours',tokens:'tokens',chars_typed:'chars typed',streak:'Best streak',days:'days',busiest_day:'Busiest day',peak_hour:'Peak hour',latest_night:'Latest night',tools:'Top tools',models:'Top models',projects:'Top projects',languages:'Top stack',times:'×',msgs:'msgs',first_meet:'First contact',persona_kicker:'Your 1-of-1 persona',poster_kicker:'Annual Report',made_with:'Generated locally with agent-year-review',longest_session:'Longest session',minutes:'min',hours:'h',top_phrase:'Catchphrase',rhythm_box:'Rhythm',stack_box:'Signature',edition:'YEAR IN REVIEW',receipt_title:'{y} AGENT CO-OP RECEIPT',receipt_thanks:'THANK YOU FOR BUILDING TOGETHER'}}
+  labels:{sessions:'sessions',user_messages:'messages',agent_messages:'replies',tool_calls:'tool calls',active_days:'active days',active_days_title:'Active days',active_hours:'active hours',tokens:'tokens',chars_typed:'chars typed',streak:'Best streak',days:'days',busiest_day:'Busiest day',peak_hour:'Peak hour',latest_night:'Latest night',tools:'Top tools',models:'Top models',projects:'Top projects',languages:'Top stack',times:'×',msgs:'msgs',first_meet:'First contact',persona_kicker:'Your 1-of-1 persona',poster_kicker:'Annual Report',made_with:'Generated locally with agent-annual-review',longest_session:'Longest session',minutes:'min',hours:'h',top_phrase:'Catchphrase',rhythm_box:'Rhythm',stack_box:'Signature',edition:'YEAR IN REVIEW',receipt_title:'{y} AGENT CO-OP RECEIPT',receipt_thanks:'THANK YOU FOR BUILDING TOGETHER'}}
 };
 const isZh=/^zh/i.test(LANG);
 const base=isZh?L10N.zh:L10N.en;
@@ -665,7 +702,7 @@ const SKIN_PAL={
  bento:{bg:'#F1F4F9',desk:'#DFE6F0',card:'#FFFFFF',card2:'#F8FAFC',ink:'#0F172A',muted:'#475569',faint:'rgba(15,23,42,.07)',line:'rgba(15,23,42,.12)',a:'#2563EB',b:'#EA580C',aSoft:'rgba(37,99,235,.11)',bSoft:'rgba(234,88,12,.11)',onA:'#FFFFFF',bw:2,pop:false,ed:false},
  noir:{bg:'#131311',desk:'#090908',card:'#1D1C19',card2:'#26241F',ink:'#F4EFE6',muted:'#B0A79A',faint:'rgba(244,239,230,.09)',line:'rgba(244,239,230,.16)',a:'#E2B366',b:'#DC6B48',aSoft:'rgba(226,179,102,.15)',bSoft:'rgba(220,107,72,.16)',onA:'#151310',bw:2,pop:false,ed:true}
 };
-const ED_STACK='"Source Han Serif SC","Noto Serif CJK SC","Songti SC","STSong","SimSun","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif';
+const ED_STACK='"Source Han Serif SC","Noto Serif CJK SC","Songti SC","PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif';
 const SANS_STACK='"PingFang SC","Hiragino Sans GB","Microsoft YaHei UI","Microsoft YaHei","Source Han Sans SC","Noto Sans CJK SC","Segoe UI",sans-serif';
 const MONO_STACK='ui-monospace,"SF Mono","Cascadia Mono",Consolas,"Microsoft YaHei UI",monospace';
 
