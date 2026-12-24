@@ -73,7 +73,7 @@ DEFAULT_PHRASES = [
     {"key": "redo", "patterns": ["不对", "错了", "重来", "重新", "不是这样", "还是不行", "wrong", "try again", "redo", "doesn't work", "not working", "still broken"]},
     {"key": "continue", "patterns": ["继续", "接着", "go on", "continue", "keep going", "proceed", "go ahead"]},
     {"key": "praise", "patterns": ["牛", "厉害", "太棒", "完美", "好用", "nice", "great", "awesome", "perfect", "amazing", "love it", "lgtm"]},
-    {"key": "please", "patterns": ["请", "麻烦", "please", "pls", "plz"]},
+    {"key": "please", "patterns": ["麻烦", "拜托", "please", "pls", "plz"]},
     {"key": "hurry", "patterns": ["快点", "赶紧", "急", "asap", "quickly", "hurry"]},
     {"key": "laugh", "patterns": ["哈哈", "hhh", "233", "笑死", "lol", "lmao", "haha", "😂", "🤣"]},
     {"key": "sorry", "patterns": ["抱歉", "不好意思", "sorry", "my bad"]},
@@ -95,6 +95,47 @@ def compile_phrase(p):
     if CJK_RE.search(p) or EMOJI_RE.search(p) or not re.search(r"[A-Za-z]", p):
         return re.compile(re.escape(p))
     return re.compile(r"(?<![A-Za-z])" + re.escape(p) + r"(?![A-Za-z])", re.IGNORECASE)
+
+
+CLAUSE_SPLIT_RE = re.compile(r"[\n\r。！？；，、,.!?;:：]+")
+CLAUSE_NOISE_RE = re.compile(r"[`/\\{}<>=\[\]]|https?://", re.IGNORECASE)
+
+
+def clause_candidates(texted, limit=40):
+    """Mine repeated short clauses as local reference material for the agent.
+
+    Intentionally light on filtering: the agent decides what is mere filler
+    versus a genuine, recognizable personal catchphrase for this specific user.
+    Counts distinct messages containing each clause.
+    """
+    counts = Counter()
+    for e in texted:
+        seen_in_msg = set()
+        for raw in CLAUSE_SPLIT_RE.split(e["text"]):
+            c = raw.strip(" \t\"'“”‘’()（）")
+            if not c or CLAUSE_NOISE_RE.search(c):
+                continue
+            digits = sum(ch.isdigit() for ch in c)
+            if len(c) and digits / len(c) > 0.4:
+                continue
+            if CJK_RE.search(c):
+                if not 3 <= len(c) <= 14:
+                    continue
+            else:
+                words = c.split()
+                if not (2 <= len(words) <= 6 and 6 <= len(c) <= 32):
+                    continue
+            key = c.lower() if not CJK_RE.search(c) else c
+            if key not in seen_in_msg:
+                seen_in_msg.add(key)
+                counts[c] += 1
+    if not counts:
+        return []
+    adaptive_min = max(3, int(len(texted) * 0.005))
+    picked = [(k, v) for k, v in counts.most_common() if v >= adaptive_min]
+    if len(picked) < 5:
+        picked = [(k, v) for k, v in counts.most_common() if v >= 3]
+    return [{"clause": k, "count": v} for k, v in picked[:limit]]
 
 
 def keyword_candidates(texted):
@@ -312,6 +353,7 @@ def aggregate(events, year, phrase_packs=DEFAULT_PHRASES, *, projects=False, key
         "top_projects": [],
         "top_languages": top((e["lang"] for e in included), 6),
         "phrases": phrase_counts(texted, phrase_packs),
+        "clause_candidates": clause_candidates(texted),
         "style": style_signals(texted),
         "coverage": {"text_messages": len(texted), "token_replies": len(token_values),
                      "orphan_events": len(events) - len(included)},

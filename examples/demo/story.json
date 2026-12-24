@@ -78,14 +78,14 @@
       "items": [
         {
           "phrase": "继续",
-          "count": 390,
+          "count": 304,
           "note": "年度最高频指令",
           "detail": "不多废话、节奏拉满——只要方向对了，你最爱用这两个字推着进度一路向前。"
         },
-        {"phrase": "不对", "count": 224, "note": "外加“还是不行” 110 次，绝不将就"},
+        {"phrase": "不对", "count": 224, "note": "严厉监工本色，绝不将就"},
         {"phrase": "谢谢", "count": 209, "note": "凶完记得道谢，礼貌拉满"},
-        {"phrase": "nice", "count": 109, "note": "看到满意效果时的第一反应"},
-        {"phrase": "哈哈", "count": 99, "note": "Bug 终于跑通时的松弛一刻"}
+        {"phrase": "还是不行啊", "count": 110, "note": "深夜破防前的经典叹气"},
+        {"phrase": "nice 太棒了", "count": 109, "note": "跑通那一刻的双语欢呼"}
       ]
     },
     "keywords": {

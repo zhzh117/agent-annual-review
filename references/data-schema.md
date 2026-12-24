@@ -36,7 +36,7 @@ Produced by `scripts/aggregate.py`:
 - `totals`: `sessions`, `user_messages`, `agent_messages`, `tool_calls`, `active_days`, `active_hours` (distinct active `YYYY-MM-DD HH` slots), `tokens` (when present), `chars_typed`.
 - Milestones: `first{ts}`, `last{ts}`, `latest_night{ts}` (latest event inside `00:00–04:59`), `busiest_day{date,count}`, `longest_streak{start,end,days}`, `longest_session{date,duration_min,messages,tool_calls}`, `peak_tokens{date,count}`.
 - Leaderboards: `top_tools`, `top_models`, `top_projects`, `top_languages` as `[{"name": "...", "count": 1}]`.
-- Local-only review helpers (stripped automatically by `render.py`): `phrases`, `coverage`, `style`, and optional `keyword_candidates` (when `--keywords` is passed). Always check `coverage` for orphan events or missing months before writing `story.json`.
+- Local-only review helpers (stripped automatically by `render.py`): `phrases`, `clause_candidates` (repeated short clauses split by punctuation for agent curation — lightly filtered, no hardcoded filler blacklist), `coverage`, `style`, and optional `keyword_candidates` (when `--keywords` is passed). Always check `coverage` for orphan events or missing months before writing `story.json`.
 
 ---
 

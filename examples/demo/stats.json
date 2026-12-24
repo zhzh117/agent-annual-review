@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated_at": "2026-12-24T00:56:29",
+  "generated_at": "2026-12-24T18:09:21",
   "totals": {
     "sessions": 462,
     "user_messages": 4061,
@@ -772,6 +772,152 @@
       "variants": {
         "哈哈": 99
       }
+    }
+  ],
+  "clause_candidates": [
+    {
+      "clause": "这块逻辑不对",
+      "count": 123
+    },
+    {
+      "clause": "这个报错啥意思",
+      "count": 123
+    },
+    {
+      "clause": "帮我修一下这个bug",
+      "count": 120
+    },
+    {
+      "clause": "帮我写个skill",
+      "count": 118
+    },
+    {
+      "clause": "ok 继续",
+      "count": 114
+    },
+    {
+      "clause": "commit一下",
+      "count": 113
+    },
+    {
+      "clause": "还是不行啊",
+      "count": 110
+    },
+    {
+      "clause": "有点卡",
+      "count": 109
+    },
+    {
+      "clause": "看看哪里慢",
+      "count": 109
+    },
+    {
+      "clause": "nice 太棒了",
+      "count": 109
+    },
+    {
+      "clause": "跑一下测试",
+      "count": 107
+    },
+    {
+      "clause": "数据清洗脚本跑太慢了",
+      "count": 107
+    },
+    {
+      "clause": "谢谢claude",
+      "count": 107
+    },
+    {
+      "clause": "不是这样的",
+      "count": 107
+    },
+    {
+      "clause": "我意思是横屏",
+      "count": 107
+    },
+    {
+      "clause": "docker起不来了",
+      "count": 106
+    },
+    {
+      "clause": "帮我解释下这段代码",
+      "count": 105
+    },
+    {
+      "clause": "ppt再精简一点",
+      "count": 105
+    },
+    {
+      "clause": "go claude",
+      "count": 104
+    },
+    {
+      "clause": "这个ui丑了点",
+      "count": 103
+    },
+    {
+      "clause": "改好看点",
+      "count": 103
+    },
+    {
+      "clause": "加个暗黑模式",
+      "count": 103
+    },
+    {
+      "clause": "能不能优化下性能",
+      "count": 103
+    },
+    {
+      "clause": "哈哈哈可以",
+      "count": 99
+    },
+    {
+      "clause": "帮我搜一下最新的文档",
+      "count": 99
+    },
+    {
+      "clause": "这个函数重构下",
+      "count": 98
+    },
+    {
+      "clause": "do u understand what i mean",
+      "count": 94
+    },
+    {
+      "clause": "用中文回答我",
+      "count": 94
+    },
+    {
+      "clause": "部署到vercel",
+      "count": 94
+    },
+    {
+      "clause": "小程序支付回调又挂了",
+      "count": 93
+    },
+    {
+      "clause": "帮我review一下代码",
+      "count": 92
+    },
+    {
+      "clause": "帮我写周报",
+      "count": 91
+    },
+    {
+      "clause": "为什么会这样",
+      "count": 89
+    },
+    {
+      "clause": "论文的图帮我画一下",
+      "count": 87
+    },
+    {
+      "clause": "继续继续",
+      "count": 86
+    },
+    {
+      "clause": "nas备份脚本写一个",
+      "count": 79
     }
   ],
   "style": {

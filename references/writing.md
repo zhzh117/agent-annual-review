@@ -51,7 +51,9 @@ Never pick from a fixed 16-persona table, and never spoil the persona on Page 1.
 5. **Calendar (`calendar`)**: Anchor the longest streak to what was actually happening during those weeks.
 6. **Favorites (`favorites`)**: Explain what the tools, branches, or projects built together; use `favorites.footers` for brief unit notes.
 7. **Highlights (`highlights`)**: Three bookmark cards for **three concrete decisions or turning points** (e.g., a marathon debugging session or an unbroken sprint week) — never recycle the top-3 stats from Page 3. Keep the 3 `detail` blurbs similar in length (2–3 lines).
-8. **Phrases (`phrases`)**: Catch the user's conversational temperament in one wry sentence.
+8. **Phrases (`phrases`)**: Use **`phrases` (short word packs)** and **`clause_candidates` (repeated short clauses split by punctuation)** together as **raw reference pools — not rigid rules**. You know this user best: decide yourself which entries are forgettable filler (`好的`, `ok`, `请`, `帮我看看`) and which are genuine, recognizable personal habits (attitude, hesitation, pivot, relief, hype, recurring demands).
+   - **Soft 5-card balance**: Put the highest-count, crisp, representative catchphrase (≤ 8 CJK chars / ≤ 3 words) in the NO.1 hero slot. For NO.2–NO.5, aim for a lively mix such as **2 short clauses + 2 contrasting short words** (e.g., `"还是不行啊"` alongside `"不对"` / `"谢谢"`), falling back gracefully to all short words when clause candidates are sparse.
+   - **Truthfulness rule**: Whatever appears on a card must be a **verbatim** phrase or clause with its exact message count from `stats.json` — never paraphrase or invent counts. Catch the user's conversational temperament in one wry sentence.
 9. **Keywords (`keywords`)**: 15–20 distinctive domain nouns and verbs weighted `1–5` (keep weight-5 focal words short).
 10. **Persona (`persona`)**: The climax reveal — title, tagline, 4 concise trait chips, 3 real ratio meters, and 3 verifiable bullets.
 11. **Letter (`letter`)**: Write like a real partner flipping through a shared notebook — **never** like a corporate thank-you card or generic AI pep talk:

@@ -51,7 +51,7 @@ python scripts/aggregate.py events.jsonl --year 2026 --tz +08:00 --out stats.jso
 # Optional: --keywords for local candidate terms; --phrases / --extra-phrases for custom catchphrases
 ```
 
-Inspect `coverage` before writing: verify that `daily` and `hourly` sums match `totals.user_messages`, check `orphan_events`, and note partial-year date ranges honestly on the cover and in `meta.note`.
+Inspect `coverage` before writing: verify that `daily` and `hourly` sums match `totals.user_messages`, check `orphan_events`, and note partial-year date ranges honestly on the cover and in `meta.note`. Also skim both `phrases` and `clause_candidates` (local-only reference pools) to pick distinctive catchphrases over generic filler words.
 
 ### 3. Author `story.json`
 
